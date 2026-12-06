@@ -1,0 +1,2576 @@
+[
+  {
+    "fullName": "thedotmack/claude-mem",
+    "stars": 121898,
+    "forks": 10634,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "paperclipai/paperclip",
+    "stars": 119781,
+    "forks": 19976,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "tt-a1i/archify",
+    "stars": 103891,
+    "forks": 7108,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Egonex-AI/Understand-Anything",
+    "stars": 95570,
+    "forks": 8135,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "code-yeongyu/oh-my-openagent",
+    "stars": 71333,
+    "forks": 5939,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ayghri/i-have-adhd",
+    "stars": 64708,
+    "forks": 3806,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "coreyhaines31/marketingskills",
+    "stars": 64603,
+    "forks": 9563,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "K-Dense-AI/scientific-agent-skills",
+    "stars": 59682,
+    "forks": 5209,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "obsidianmd/obsidian-skills",
+    "stars": 56510,
+    "forks": 3985,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "wshobson/agents",
+    "stars": 43250,
+    "forks": 4584,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alchaincyf/nuwa-skill",
+    "stars": 39833,
+    "forks": 5048,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "VoltAgent/awesome-agent-skills",
+    "stars": 37843,
+    "forks": 4335,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "elementalsouls/Claude-BugHunter",
+    "stars": 35607,
+    "forks": 3527,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alchaincyf/huashu-design",
+    "stars": 31708,
+    "forks": 3330,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "nanocoai/nanoclaw",
+    "stars": 31215,
+    "forks": 12587,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alirezarezvani/claude-skills",
+    "stars": 30956,
+    "forks": 4260,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "OthmanAdi/planning-with-files",
+    "stars": 28377,
+    "forks": 2346,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "JimLiu/baoyu-skills",
+    "stars": 28242,
+    "forks": 3058,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "titanwings/distilly",
+    "stars": 27029,
+    "forks": 2297,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "google/elephant-goldfish-model",
+    "stars": 25335,
+    "forks": 1878,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Vincentwei1021/video-shotcraft",
+    "stars": 25170,
+    "forks": 2269,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "latent-spaces/brag",
+    "stars": 23478,
+    "forks": 1822,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "teng-lin/notebooklm-py",
+    "stars": 20498,
+    "forks": 2709,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "nidhinjs/prompt-master",
+    "stars": 16605,
+    "forks": 1912,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "travisvn/awesome-claude-skills",
+    "stars": 16018,
+    "forks": 2239,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "yusufkaraaslan/Skill_Seekers",
+    "stars": 15414,
+    "forks": 1582,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Orchestra-Research/AI-Research-SKILLs",
+    "stars": 15040,
+    "forks": 1036,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "NevaMind-AI/memU",
+    "stars": 14662,
+    "forks": 1108,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jeffallan/claude-skills",
+    "stars": 12612,
+    "forks": 1248,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "SnailSploit/Claude-Red",
+    "stars": 11937,
+    "forks": 1689,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jakeschincariol/replica-skill",
+    "stars": 11633,
+    "forks": 2126,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "stars": 11537,
+    "forks": 414,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jakeschincariol/day-trader-skill",
+    "stars": 11106,
+    "forks": 2680,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alchaincyf/zhangxuefeng-skill",
+    "stars": 10876,
+    "forks": 2702,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "anbeime/skill",
+    "stars": 10233,
+    "forks": 900,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "kaomei/stickman-video-director",
+    "stars": 10087,
+    "forks": 1712,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zenstory-ai/oh-story-claudecode",
+    "stars": 9177,
+    "forks": 1293,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "WenyuChiou/awesome-agentic-ai-zh",
+    "stars": 9133,
+    "forks": 1116,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Ryze-AI-Adgent/marketing-engineering-skills",
+    "stars": 9100,
+    "forks": 606,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ScrapeCreators/social-media-research-skills",
+    "stars": 8889,
+    "forks": 361,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "gosom/google-maps-scraper",
+    "stars": 8641,
+    "forks": 1378,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "kaankiziltug/logo-design-skill",
+    "stars": 8591,
+    "forks": 666,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alchaincyf/huashu-art-motion",
+    "stars": 8309,
+    "forks": 805,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "deanpeters/Product-Manager-Skills",
+    "stars": 8275,
+    "forks": 989,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alchaincyf/darwin-skill",
+    "stars": 7161,
+    "forks": 736,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "QingYunA/answer-me-with-html",
+    "stars": 6847,
+    "forks": 468,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "browser-act/skills",
+    "stars": 6465,
+    "forks": 354,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "sergebulaev/linkedin-skills",
+    "stars": 6436,
+    "forks": 1028,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ikaijua/Awesome-AITools",
+    "stars": 6410,
+    "forks": 1177,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "backnotprop/pstack",
+    "stars": 6109,
+    "forks": 445,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "arjun988/blender-skills",
+    "stars": 6054,
+    "forks": 540,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jakeschincariol/founder-skill",
+    "stars": 6047,
+    "forks": 781,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Appllama/appllama-skills",
+    "stars": 5800,
+    "forks": 290,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zenstory-ai/drama-skills",
+    "stars": 5425,
+    "forks": 885,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "michael-denyer/pstack-claude",
+    "stars": 5281,
+    "forks": 510,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zenbu-labs/terminal-browser",
+    "stars": 5212,
+    "forks": 272,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "liustack/modlens",
+    "stars": 5153,
+    "forks": 160,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "EL4CTEO/blender-skills",
+    "stars": 4947,
+    "forks": 479,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "scenario-labs/skills",
+    "stars": 4839,
+    "forks": 464,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "nowork-studio/notfair-plugin",
+    "stars": 4370,
+    "forks": 547,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "oil-oil/oil-ui",
+    "stars": 4299,
+    "forks": 256,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jakeschincariol/linkedin-agent-skill",
+    "stars": 4263,
+    "forks": 691,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "rebelytics/one-skill-to-rule-them-all",
+    "stars": 4115,
+    "forks": 416,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "parcadei/Continuous-Claude-v3",
+    "stars": 3956,
+    "forks": 305,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Ar9av/obsidian-wiki",
+    "stars": 3863,
+    "forks": 380,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "geekjourneyx/md2wechat-skill",
+    "stars": 3837,
+    "forks": 425,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "davepoon/buildwithclaude",
+    "stars": 3834,
+    "forks": 829,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "glitternetwork/pinme",
+    "stars": 3763,
+    "forks": 276,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alchaincyf/huashu-motion",
+    "stars": 3484,
+    "forks": 363,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "codeaashu/claude-code",
+    "stars": 3472,
+    "forks": 3652,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Natively-AI-assistant/natively-cluely-ai-assistant",
+    "stars": 3460,
+    "forks": 733,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zhuyansen/awesome-claude-video-skills",
+    "stars": 3441,
+    "forks": 328,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "NiazMorshed2007/reanimate",
+    "stars": 3360,
+    "forks": 323,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "plugin87/ux-ui-agent-skills",
+    "stars": 3288,
+    "forks": 320,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "oil-oil/oil-motion",
+    "stars": 3235,
+    "forks": 233,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "addyosmani/web-quality-skills",
+    "stars": 3174,
+    "forks": 275,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "UnderleveledBuilder/awesome-short-drama-skills",
+    "stars": 3139,
+    "forks": 389,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "caru-ini/stack-diagram",
+    "stars": 3136,
+    "forks": 175,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "erkamyaman/unslop-anything",
+    "stars": 3084,
+    "forks": 277,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "wondelai/skills",
+    "stars": 3033,
+    "forks": 297,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "rohitg00/pro-workflow",
+    "stars": 2974,
+    "forks": 299,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alexgreensh/anidoodle",
+    "stars": 2780,
+    "forks": 249,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "DozenTwelve/Papermorph",
+    "stars": 2764,
+    "forks": 364,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Mahanaicoach/google-maps-scraper-kit",
+    "stars": 2739,
+    "forks": 552,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "iart-ai/motion-skills",
+    "stars": 2686,
+    "forks": 298,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "romainsimon/paperasse",
+    "stars": 2653,
+    "forks": 202,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "cbrock84/headcount",
+    "stars": 2594,
+    "forks": 428,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "antonbabenko/terraform-skill",
+    "stars": 2523,
+    "forks": 234,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "coldteadotai/pr-lens",
+    "stars": 2474,
+    "forks": 106,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Claude-Guardian/Claude-Guardian",
+    "stars": 2461,
+    "forks": 272,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alchaincyf/huashu-skills",
+    "stars": 2398,
+    "forks": 321,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jakeschincariol/trader-skill",
+    "stars": 2355,
+    "forks": 505,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Illyism/seo-skills",
+    "stars": 2322,
+    "forks": 247,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "EricJujianZou/rederive",
+    "stars": 2282,
+    "forks": 114,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zhuyansen/new-term-radar",
+    "stars": 2263,
+    "forks": 666,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "morganlinton/BeautifulRust",
+    "stars": 2227,
+    "forks": 108,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zanwei/design-dna",
+    "stars": 2202,
+    "forks": 122,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "c2g-dev/city2graph",
+    "stars": 2073,
+    "forks": 218,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "oil-oil/beautify-github-readme",
+    "stars": 2056,
+    "forks": 141,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "artemnovitckii/claude-animation-skills",
+    "stars": 2046,
+    "forks": 292,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "morluto/rea",
+    "stars": 490649,
+    "forks": 118507,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "DietrichGebert/ponytail",
+    "stars": 205520,
+    "forks": 11844,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "anthropics/skills",
+    "stars": 204836,
+    "forks": 24015,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "garrytan/gstack",
+    "stars": 142629,
+    "forks": 21236,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Leonxlnx/taste-skill",
+    "stars": 126052,
+    "forks": 8553,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "addyosmani/agent-skills",
+    "stars": 122911,
+    "forks": 12776,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "pbakaus/impeccable",
+    "stars": 122614,
+    "forks": 7479,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "nexu-io/open-design",
+    "stars": 111195,
+    "forks": 12523,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "heygen-com/hyperframes",
+    "stars": 96315,
+    "forks": 9150,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "career-ops-hq/career-ops",
+    "stars": 86639,
+    "forks": 15826,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mvanhorn/last30days-skill",
+    "stars": 81130,
+    "forks": 7540,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ComposioHQ/awesome-claude-skills",
+    "stars": 81078,
+    "forks": 10081,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "cathrynlavery/diagram-design",
+    "stars": 79626,
+    "forks": 5588,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "blader/humanizer",
+    "stars": 77425,
+    "forks": 6111,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "emilkowalski/skills",
+    "stars": 63059,
+    "forks": 3798,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "hesreallyhim/awesome-claude-code",
+    "stars": 59466,
+    "forks": 5053,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alibaba/open-code-review",
+    "stars": 58389,
+    "forks": 4643,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "CherryHQ/cherry-studio",
+    "stars": 54162,
+    "forks": 5326,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "VoltAgent/awesome-openclaw-skills",
+    "stars": 54124,
+    "forks": 5090,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "sickn33/agentic-awesome-skills",
+    "stars": 50896,
+    "forks": 7393,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "reactive-resume/reactive-resume",
+    "stars": 46394,
+    "forks": 5002,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "github/awesome-copilot",
+    "stars": 41863,
+    "forks": 5505,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "virgiliojr94/book-to-skill",
+    "stars": 39780,
+    "forks": 4267,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "davila7/claude-code-templates",
+    "stars": 34828,
+    "forks": 4275,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "topoteretes/cognee",
+    "stars": 33860,
+    "forks": 3606,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "googleworkspace/cli",
+    "stars": 32643,
+    "forks": 2030,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "yikart/AiToEarn",
+    "stars": 29072,
+    "forks": 4977,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "NVIDIA/SkillSpector",
+    "stars": 28893,
+    "forks": 2616,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "phuryn/pm-skills",
+    "stars": 28551,
+    "forks": 2925,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "agentskills/agentskills",
+    "stars": 27904,
+    "forks": 2124,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "citrolabs/ego-lite",
+    "stars": 26400,
+    "forks": 1485,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "pascalorg/editor",
+    "stars": 26017,
+    "forks": 3250,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "lemomo-ai/lemo-opuscar",
+    "stars": 25986,
+    "forks": 3462,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "KKKKhazix/khazix-skills",
+    "stars": 22816,
+    "forks": 2394,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "eclipse-theia/theia",
+    "stars": 21806,
+    "forks": 2960,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "microsoft/SkillOpt",
+    "stars": 19609,
+    "forks": 1869,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "nexu-io/openmotion",
+    "stars": 18900,
+    "forks": 1881,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "dreammis/social-auto-upload",
+    "stars": 17290,
+    "forks": 2931,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "kubesphere/kubesphere",
+    "stars": 17090,
+    "forks": 2747,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AgriciDaniel/claude-obsidian",
+    "stars": 16980,
+    "forks": 1658,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "JuneYaooo/rea-video",
+    "stars": 16501,
+    "forks": 2378,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "alibaba/zvec",
+    "stars": 16319,
+    "forks": 1029,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "eigent-ai/eigent",
+    "stars": 15967,
+    "forks": 1897,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "krillinai/OpenCreator",
+    "stars": 14835,
+    "forks": 1697,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "kajisho5/ffmpeg-skill",
+    "stars": 14550,
+    "forks": 1132,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "erkamyaman/rust-anything",
+    "stars": 14441,
+    "forks": 1223,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "gamedev-skills/awesome-gamedev-agent-skills",
+    "stars": 13558,
+    "forks": 1432,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "tw93/Kami",
+    "stars": 12734,
+    "forks": 597,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AgriciDaniel/claude-ads",
+    "stars": 11568,
+    "forks": 1658,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "patch-gg/pixelfx",
+    "stars": 11410,
+    "forks": 1429,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "aden-hive/hive",
+    "stars": 11205,
+    "forks": 5628,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Agents365-ai/drawio-skill",
+    "stars": 11136,
+    "forks": 764,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "miqdadbadjuber/anti-slop",
+    "stars": 10903,
+    "forks": 733,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "tigerless-labs/autoharness",
+    "stars": 10481,
+    "forks": 669,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mutonby/openshorts",
+    "stars": 10293,
+    "forks": 2193,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Gentleman-Programming/gentle-ai",
+    "stars": 9785,
+    "forks": 919,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mvschwarz/openrig",
+    "stars": 9043,
+    "forks": 791,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "jnMetaCode/superpowers-zh",
+    "stars": 8676,
+    "forks": 804,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "trailofbits/skills",
+    "stars": 8663,
+    "forks": 760,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "JetBrains/thinkrail",
+    "stars": 8560,
+    "forks": 551,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ningzimu/codex-ppt-skill",
+    "stars": 8397,
+    "forks": 398,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "YaoApp/yao",
+    "stars": 8377,
+    "forks": 741,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Oldcircle/geo-sleuth",
+    "stars": 8227,
+    "forks": 983,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "xixu-me/xget",
+    "stars": 8217,
+    "forks": 1304,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "gepa-ai/gepa",
+    "stars": 7713,
+    "forks": 649,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "tw93/Waza",
+    "stars": 7674,
+    "forks": 439,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "refly-ai/refly",
+    "stars": 7574,
+    "forks": 731,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Devin-AXIS/iPolloWork",
+    "stars": 7572,
+    "forks": 1136,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "htdt/godogen",
+    "stars": 7551,
+    "forks": 693,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "internet-court/internet-court-skill",
+    "stars": 7245,
+    "forks": 132,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "larashero3-dotcom/lieflat-charts",
+    "stars": 7081,
+    "forks": 424,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "epoko77-ai/im-not-ai",
+    "stars": 6933,
+    "forks": 769,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "EL4CTEO/fast-anything",
+    "stars": 6690,
+    "forks": 523,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "dmmulroy/anti-slop",
+    "stars": 6625,
+    "forks": 187,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "htmlstreamofficial/preline",
+    "stars": 6556,
+    "forks": 418,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "n8n-io/n8n",
+    "stars": 213219,
+    "forks": 61758,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "google-gemini/gemini-cli",
+    "stars": 109677,
+    "forks": 15094,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "D4Vinci/Scrapling",
+    "stars": 108196,
+    "forks": 11402,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "koala73/worldmonitor",
+    "stars": 91528,
+    "forks": 14231,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ruvnet/ruflo",
+    "stars": 82912,
+    "forks": 9779,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "upstash/context7",
+    "stars": 65949,
+    "forks": 3314,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "sansan0/TrendRadar",
+    "stars": 64108,
+    "forks": 24971,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 61061,
+    "forks": 5050,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "DeusData/codebase-memory-mcp",
+    "stars": 49670,
+    "forks": 4175,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "bytedance/UI-TARS-desktop",
+    "stars": 39610,
+    "forks": 4073,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "DayuanJiang/next-ai-draw-io",
+    "stars": 37371,
+    "forks": 3854,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "github/github-mcp-server",
+    "stars": 35006,
+    "forks": 5483,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mksglu/context-mode",
+    "stars": 34872,
+    "forks": 2411,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "oraios/serena",
+    "stars": 31994,
+    "forks": 2196,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "assafelovic/gpt-researcher",
+    "stars": 31078,
+    "forks": 4306,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "activepieces/activepieces",
+    "stars": 25911,
+    "forks": 4600,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "modelcontextprotocol/python-sdk",
+    "stars": 25072,
+    "forks": 4211,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "xerj-org/xerj",
+    "stars": 24968,
+    "forks": 1397,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "czlonkowski/n8n-mcp",
+    "stars": 23353,
+    "forks": 3679,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "1Panel-dev/MaxKB",
+    "stars": 23259,
+    "forks": 3245,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zhouxiaoka/autoclip",
+    "stars": 22403,
+    "forks": 3112,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Evil0ctal/Douyin_TikTok_Download_API",
+    "stars": 21762,
+    "forks": 3021,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "modelscope/FunASR",
+    "stars": 21224,
+    "forks": 2154,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "stars": 20475,
+    "forks": 1622,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "rocketride-org/rocketride-server",
+    "stars": 19922,
+    "forks": 8610,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "apify/apify-mcp-server",
+    "stars": 19445,
+    "forks": 515,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "nukeop/nuclear",
+    "stars": 19097,
+    "forks": 1364,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "microsoft/mcp-for-beginners",
+    "stars": 17805,
+    "forks": 5725,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "xpzouying/xiaohongshu-mcp",
+    "stars": 17492,
+    "forks": 2563,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "MODSetter/SurfSense",
+    "stars": 17383,
+    "forks": 1719,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "triggerdotdev/trigger.dev",
+    "stars": 16899,
+    "forks": 1562,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "budtmo/docker-android",
+    "stars": 16245,
+    "forks": 1800,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "liketrek/TREK",
+    "stars": 16142,
+    "forks": 1391,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "open-metadata/OpenMetadata",
+    "stars": 15964,
+    "forks": 2563,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "spree/spree",
+    "stars": 15876,
+    "forks": 5332,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "tonhowtf/omniget",
+    "stars": 14856,
+    "forks": 1296,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "OpenByteInc/QuantDinger",
+    "stars": 14234,
+    "forks": 2910,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "0x4m4/hexstrike-ai",
+    "stars": 14178,
+    "forks": 2970,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "modelcontextprotocol/typescript-sdk",
+    "stars": 13874,
+    "forks": 2478,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mrexodia/ida-pro-mcp",
+    "stars": 13701,
+    "forks": 1696,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ccfos/nightingale",
+    "stars": 13547,
+    "forks": 1811,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "JoeanAmier/XHS-Downloader",
+    "stars": 13525,
+    "forks": 1970,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "tadata-org/fastapi_mcp",
+    "stars": 12035,
+    "forks": 967,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "0xJacky/nginx-ui",
+    "stars": 11949,
+    "forks": 945,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "trailhq/Trail-Code",
+    "stars": 11651,
+    "forks": 1046,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "xinnan-tech/xiaozhi-esp32-server",
+    "stars": 11514,
+    "forks": 3907,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mobile-next/mobile-mcp",
+    "stars": 11139,
+    "forks": 994,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mcp-use/mcp-use",
+    "stars": 11052,
+    "forks": 1570,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "awslabs/mcp",
+    "stars": 9996,
+    "forks": 1921,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "openstatusHQ/openstatus",
+    "stars": 9298,
+    "forks": 817,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "homarr-labs/dashboard-icons",
+    "stars": 9219,
+    "forks": 728,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "irinabuht12-oss/google-ads-meta-ads-mcp",
+    "stars": 8889,
+    "forks": 373,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "firerpa/lamda",
+    "stars": 8798,
+    "forks": 1196,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "qybaihe/bla",
+    "stars": 8343,
+    "forks": 995,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "osaurus-ai/osaurus",
+    "stars": 8266,
+    "forks": 502,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "devlikeapro/waha",
+    "stars": 8015,
+    "forks": 1947,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "firecrawl/firecrawl-mcp-server",
+    "stars": 7998,
+    "forks": 956,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "yzfly/Awesome-MCP-ZH",
+    "stars": 7896,
+    "forks": 1359,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Zipstack/unstract",
+    "stars": 7496,
+    "forks": 765,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "BrowserMCP/mcp",
+    "stars": 7455,
+    "forks": 616,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AgentDeskAI/browser-tools-mcp",
+    "stars": 7349,
+    "forks": 540,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "getsentry/MobileBuildMCP",
+    "stars": 6629,
+    "forks": 331,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Marker-Inc-Korea/AutoRAG",
+    "stars": 6567,
+    "forks": 567,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "MinishLab/semble",
+    "stars": 6527,
+    "forks": 296,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "bethington/ghidra-mcp",
+    "stars": 6447,
+    "forks": 418,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "lemonade-sdk/lemonade",
+    "stars": 6354,
+    "forks": 585,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "54yyyu/zotero-mcp",
+    "stars": 6267,
+    "forks": 498,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AhmadHassan-BTed/Jantt",
+    "stars": 6238,
+    "forks": 29,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "onehumanbeing/esp32-iphone-agent",
+    "stars": 5907,
+    "forks": 808,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Klavis-AI/klavis",
+    "stars": 5825,
+    "forks": 573,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "TabularisDB/tabularis",
+    "stars": 5619,
+    "forks": 452,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "JerBouma/FinanceToolkit",
+    "stars": 5599,
+    "forks": 662,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "KnockOutEZ/wigolo",
+    "stars": 5578,
+    "forks": 474,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "vitali87/code-graph-rag",
+    "stars": 5468,
+    "forks": 743,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "atilaahmettaner/tradingmcp",
+    "stars": 5371,
+    "forks": 1042,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "FunnyWolf/Viper",
+    "stars": 5369,
+    "forks": 715,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "exa-labs/exa-mcp-server",
+    "stars": 5301,
+    "forks": 417,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Manavarya09/design-extract",
+    "stars": 5276,
+    "forks": 437,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "jordan-gibbs/hyperresearch",
+    "stars": 5250,
+    "forks": 535,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "arxhr007/Aliens_eye",
+    "stars": 5097,
+    "forks": 602,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "clidey/whodb",
+    "stars": 5080,
+    "forks": 259,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "XinaTian/MROffice",
+    "stars": 5069,
+    "forks": 286,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "withcoral/coral",
+    "stars": 5042,
+    "forks": 232,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "speedyapply/JobSpy",
+    "stars": 4962,
+    "forks": 981,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Minglink/dsh-infinite-gen-5",
+    "stars": 4851,
+    "forks": 700,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "IvanMurzak/Unity-MCP",
+    "stars": 4792,
+    "forks": 427,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "dagucloud/dagu",
+    "stars": 4765,
+    "forks": 436,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "gary23w/f-ck_data_brokers",
+    "stars": 4718,
+    "forks": 438,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "u14app/deep-research",
+    "stars": 4694,
+    "forks": 1048,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "modelcontextprotocol/csharp-sdk",
+    "stars": 4676,
+    "forks": 868,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "affaan-m/ECC",
+    "stars": 317230,
+    "forks": 46469,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "multica-ai/andrej-karpathy-skills",
+    "stars": 238819,
+    "forks": 23715,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Graphify-Labs/graphify",
+    "stars": 157481,
+    "forks": 15152,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Nutlope/hallmark",
+    "stars": 67424,
+    "forks": 3766,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Imbad0202/academic-research-skills",
+    "stars": 59755,
+    "forks": 4533,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "LibreChat-AI/LibreChat",
+    "stars": 47870,
+    "forks": 9874,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zhaoxuya520/reverse-skill",
+    "stars": 45821,
+    "forks": 6885,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Donchitos/Claude-Code-Game-Studios",
+    "stars": 42223,
+    "forks": 5545,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mukul975/Anthropic-Cybersecurity-Skills",
+    "stars": 37199,
+    "forks": 4568,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AgriciDaniel/claude-seo",
+    "stars": 34823,
+    "forks": 4403,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "heydamir/unslop",
+    "stars": 26614,
+    "forks": 1735,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "op7418/Humanizer-zh",
+    "stars": 24415,
+    "forks": 1496,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "liyupi/ai-guide",
+    "stars": 22686,
+    "forks": 2456,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "google-labs-code/stitch-skills",
+    "stars": 16775,
+    "forks": 1927,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "wasp-lang/open-saas",
+    "stars": 16548,
+    "forks": 2000,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "NanmiCoder/cc-haha",
+    "stars": 15741,
+    "forks": 8612,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "genspark-ai/genoffice",
+    "stars": 13387,
+    "forks": 1854,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jakeschincariol/instagram-agent-skill",
+    "stars": 12254,
+    "forks": 1904,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zubair-trabzada/geo-seo-claude",
+    "stars": 12146,
+    "forks": 1808,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "BehiSecc/awesome-claude-skills",
+    "stars": 10533,
+    "forks": 2515,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ykdojo/claude-code-tips",
+    "stars": 10421,
+    "forks": 834,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "rehan-remade/universal-modder",
+    "stars": 10068,
+    "forks": 1144,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "diet103/claude-code-infrastructure-showcase",
+    "stars": 10060,
+    "forks": 1191,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "tradermonty/claude-trading-skills",
+    "stars": 9941,
+    "forks": 1548,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "eze-is/web-access",
+    "stars": 9525,
+    "forks": 680,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "MengTo/Skills",
+    "stars": 9296,
+    "forks": 1066,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jakeschincariol/youtube-agent-skill",
+    "stars": 8915,
+    "forks": 2403,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "SimoneAvogadro/android-reverse-engineering-skill",
+    "stars": 8865,
+    "forks": 1015,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Master-cai/Research-Paper-Writing-Skills",
+    "stars": 8826,
+    "forks": 406,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "op7418/guizang-social-card-skill",
+    "stars": 8402,
+    "forks": 629,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "xingkongliang/skills-manager",
+    "stars": 7969,
+    "forks": 658,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "PleasePrompto/notebooklm-skill",
+    "stars": 7807,
+    "forks": 915,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Cocoon-AI/architecture-diagram-generator",
+    "stars": 7692,
+    "forks": 589,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "FlorianBruniaux/claude-code-ultimate-guide",
+    "stars": 7629,
+    "forks": 949,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "eternityspring/shuohao-skills",
+    "stars": 7510,
+    "forks": 1069,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "tech-leads-club/agent-skills",
+    "stars": 7241,
+    "forks": 572,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AIScientists-Dev/academic-humanizer",
+    "stars": 7200,
+    "forks": 506,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "danyuchn/asd-ste100-skill",
+    "stars": 7193,
+    "forks": 417,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "WorldFlowAI/everything-claude-code",
+    "stars": 7150,
+    "forks": 1047,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "uditgoenka/autoresearch",
+    "stars": 6907,
+    "forks": 493,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "SawyerHood/dev-browser",
+    "stars": 6766,
+    "forks": 446,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "czlonkowski/n8n-skills",
+    "stars": 6763,
+    "forks": 1103,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "twostraws/SwiftUI-Agent-Skill",
+    "stars": 6669,
+    "forks": 264,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "joeseesun/qiaomu-anything-to-notebooklm",
+    "stars": 6640,
+    "forks": 710,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "conorbronsdon/avoid-ai-writing",
+    "stars": 6551,
+    "forks": 567,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "dickwu/apple-design-skill",
+    "stars": 6535,
+    "forks": 498,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zLanqing/codex-claude-academic-skills",
+    "stars": 6526,
+    "forks": 336,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "vinvcn/mattpocock-skills-zh-CN",
+    "stars": 6343,
+    "forks": 492,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mromidev/claude-animated-shorts",
+    "stars": 6322,
+    "forks": 1254,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ChrisWiles/claude-code-showcase",
+    "stars": 6089,
+    "forks": 577,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zarazhangrui/codebase-to-course",
+    "stars": 5858,
+    "forks": 576,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "nateherkai/scroll-craft",
+    "stars": 5763,
+    "forks": 802,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "vercel-labs/agent-skills",
+    "stars": 35500,
+    "forks": 3105,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "stars": 18489,
+    "forks": 1532,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "janestreet/agent_skills",
+    "stars": 16792,
+    "forks": 1113,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "heilcheng/awesome-agent-skills",
+    "stars": 6468,
+    "forks": 909,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "libukai/awesome-agent-skills",
+    "stars": 5239,
+    "forks": 536,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AvdLee/SwiftUI-Agent-Skill",
+    "stars": 3955,
+    "forks": 190,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "supabase/agent-skills",
+    "stars": 3197,
+    "forks": 290,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "twostraws/Swift-Agent-Skills",
+    "stars": 3118,
+    "forks": 121,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "apify/agent-skills",
+    "stars": 2536,
+    "forks": 287,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "WordPress/agent-skills",
+    "stars": 2432,
+    "forks": 360,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "FrancyJGLisboa/agent-skills-platform",
+    "stars": 2418,
+    "forks": 265,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "LeoYeAI/agent-master-skills",
+    "stars": 2243,
+    "forks": 341,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AvdLee/Swift-Concurrency-Agent-Skill",
+    "stars": 1741,
+    "forks": 101,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "callstackincubator/agent-skills",
+    "stars": 1724,
+    "forks": 120,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "datawhalechina/agent-skills-with-anthropic",
+    "stars": 1600,
+    "forks": 205,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "https-deeplearning-ai/sc-agent-skills-files",
+    "stars": 1446,
+    "forks": 625,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AvdLee/Xcode-Build-Optimization-Agent-Skill",
+    "stars": 1284,
+    "forks": 52,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "BagelHole/DevOps-Security-Agent-Skills",
+    "stars": 1241,
+    "forks": 179,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "itsmostafa/aws-agent-skills",
+    "stars": 1176,
+    "forks": 449,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "MoizIbnYousaf/ai-agent-skills",
+    "stars": 1164,
+    "forks": 139,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Kotlin/kotlin-agent-skills",
+    "stars": 1160,
+    "forks": 46,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "openclaw/agent-skills",
+    "stars": 1129,
+    "forks": 130,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Bhanunamikaze/Agentic-SEO-Skill",
+    "stars": 1118,
+    "forks": 164,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "GarethManning/education-agent-skills",
+    "stars": 1096,
+    "forks": 151,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+    "stars": 1080,
+    "forks": 118,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "thedivergentai/Game-Dev-Agentic-Skills",
+    "stars": 1033,
+    "forks": 68,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "new-silvermoon/awesome-android-agent-skills",
+    "stars": 1017,
+    "forks": 105,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "hashicorp/agent-skills",
+    "stars": 950,
+    "forks": 137,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "daixudk96-max/agent-skill-gate",
+    "stars": 943,
+    "forks": 30,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "sunbigfly/ppt-agent-skills",
+    "stars": 936,
+    "forks": 92,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ast-grep/agent-skill",
+    "stars": 916,
+    "forks": 39,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "oxylabs/agent-skills",
+    "stars": 865,
+    "forks": 2,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "njzjz/nsfc-agent-skills",
+    "stars": 855,
+    "forks": 99,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "MicrosoftDocs/Agent-Skills",
+    "stars": 829,
+    "forks": 135,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "darkrishabh/agent-skills-eval",
+    "stars": 823,
+    "forks": 45,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "dbt-labs/dbt-agent-skills",
+    "stars": 778,
+    "forks": 65,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "JimLiu/Illustrated-Agent-Skills",
+    "stars": 757,
+    "forks": 107,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "laravel/agent-skills",
+    "stars": 750,
+    "forks": 30,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "skillmatic-ai/awesome-agent-skills",
+    "stars": 702,
+    "forks": 265,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "JackyST0/awesome-agent-skills",
+    "stars": 674,
+    "forks": 181,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ynulihao/AgentSkillOS",
+    "stars": 624,
+    "forks": 79,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "chenjin-cmd/agent-skills-launch-pack_",
+    "stars": 620,
+    "forks": 97,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "elastic/agent-skills",
+    "stars": 615,
+    "forks": 59,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "twostraws/Swift-Concurrency-Agent-Skill",
+    "stars": 607,
+    "forks": 24,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "sleekdotdesign/agent-skills",
+    "stars": 603,
+    "forks": 55,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "HoangNguyen0403/agent-skills-standard",
+    "stars": 597,
+    "forks": 167,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "TheQtCompanyRnD/agent-skills",
+    "stars": 586,
+    "forks": 62,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ClickHouse/agent-skills",
+    "stars": 582,
+    "forks": 39,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "firebase/agent-skills",
+    "stars": 535,
+    "forks": 124,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "zhuyansen/agent-skills-hub",
+    "stars": 529,
+    "forks": 60,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Dokhacgiakhoa/Agent-Skills-4-Vibe-Coding-CLI",
+    "stars": 511,
+    "forks": 146,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "cosmicstack-labs/mercury-agent-skills",
+    "stars": 498,
+    "forks": 68,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "lingzhi227/agent-research-skills",
+    "stars": 492,
+    "forks": 51,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "OWASP/www-project-agentic-skills-top-10",
+    "stars": 487,
+    "forks": 119,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "twostraws/Swift-Testing-Agent-Skill",
+    "stars": 487,
+    "forks": 21,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AvdLee/Swift-Testing-Agent-Skill",
+    "stars": 485,
+    "forks": 21,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "twostraws/SwiftData-Agent-Skill",
+    "stars": 476,
+    "forks": 25,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+    "stars": 470,
+    "forks": 108,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "arpitg1304/robotics-agent-skills",
+    "stars": 445,
+    "forks": 56,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "databricks/databricks-agent-skills",
+    "stars": 426,
+    "forks": 109,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "cloudflare/agent-skills-discovery-rfc",
+    "stars": 408,
+    "forks": 23,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "LambdaTest/agent-skills",
+    "stars": 402,
+    "forks": 79,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "disler/agent-sandbox-skill",
+    "stars": 395,
+    "forks": 96,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "bruc3van/agent-skills-guard",
+    "stars": 392,
+    "forks": 35,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "futantan/agent-skills.md",
+    "stars": 381,
+    "forks": 54,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "niaka3dayo/agent-skills-vrc-udon",
+    "stars": 378,
+    "forks": 5,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "frankxai/awesome-motion-design-agent-skills",
+    "stars": 339,
+    "forks": 61,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Jakeschincariol/chatgpt-youtube-agent-skill",
+    "stars": 336,
+    "forks": 91,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mrhlaingbwardev/agentic-hacking-skills",
+    "stars": 330,
+    "forks": 45,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "AvdLee/Core-Data-Agent-Skill",
+    "stars": 324,
+    "forks": 17,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "keli-wen/agentic-harness-patterns-skill",
+    "stars": 312,
+    "forks": 54,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "hoodini/ai-agents-skills",
+    "stars": 306,
+    "forks": 78,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "intellectronica/agent-skills",
+    "stars": 306,
+    "forks": 27,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Kadajett/agent-nestjs-skills",
+    "stars": 305,
+    "forks": 36,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "LLMSecurity/awesome-agent-skills-security",
+    "stars": 301,
+    "forks": 154,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "chrlsio/agent-skills",
+    "stars": 299,
+    "forks": 33,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "joshuadavidthomas/opencode-agent-skills",
+    "stars": 296,
+    "forks": 33,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Misaka-Mikoto-Tech/agent-skills",
+    "stars": 296,
+    "forks": 14,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Kyure-A/agent-skills-nix",
+    "stars": 292,
+    "forks": 23,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "intertwine/dspy-agent-skills",
+    "stars": 282,
+    "forks": 24,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "agent-ecosystem/skill-validator",
+    "stars": 276,
+    "forks": 33,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "fugazi/test-automation-skills-agents",
+    "stars": 275,
+    "forks": 54,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "seb1n/awesome-ai-agent-skills",
+    "stars": 268,
+    "forks": 56,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Melvynx/video-agent-skills",
+    "stars": 263,
+    "forks": 52,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "cafe3310/public-agent-skills",
+    "stars": 262,
+    "forks": 30,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "NanmiCoder/skills-agent-proto",
+    "stars": 257,
+    "forks": 60,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "jsmastery-pro/jsm-agent-skill",
+    "stars": 252,
+    "forks": 43,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Akxan/ppt-agent-skill",
+    "stars": 251,
+    "forks": 52,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "fluxcd/agent-skills",
+    "stars": 246,
+    "forks": 13,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "langgptai/awesome-claude-prompts",
+    "stars": 5620,
+    "forks": 660,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "croffasia/cc-blueprint-toolkit",
+    "stars": 199,
+    "forks": 26,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "MetcalfSolutions/Satori",
+    "stars": 127,
+    "forks": 15,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ai-for-developers/awesome-claude",
+    "stars": 90,
+    "forks": 38,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ConsciousML/prompt-engineering-hub",
+    "stars": 28,
+    "forks": 4,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "sandipan1/awesome-claude-skills",
+    "stars": 21,
+    "forks": 30,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "TaplioOfficial/taplio-linkedin-claude-skills",
+    "stars": 12,
+    "forks": 0,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "linny006/claude-code-plugin-tracker",
+    "stars": 6,
+    "forks": 1,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Smaiil/awesome-claude-agents",
+    "stars": 4,
+    "forks": 2,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "ajayfastfooted329/claude-linkedin-post-creator",
+    "stars": 2,
+    "forks": 2,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "leefufufufufu-rgb/claude-personas",
+    "stars": 1,
+    "forks": 0,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "sobadgirl/awesome-claude-cn",
+    "stars": 1,
+    "forks": 0,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "mustafayilmazart/kesif-claude-skills",
+    "stars": 0,
+    "forks": 0,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "modelcontextprotocol/servers",
+    "stars": 92573,
+    "forks": 12038,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "cline/cline",
+    "stars": 72092,
+    "forks": 8034,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "continuedev/continue",
+    "stars": 36626,
+    "forks": 5614,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "Aider-AI/aider",
+    "stars": 50374,
+    "forks": 5163,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "browser-use/browser-use",
+    "stars": 122845,
+    "forks": 13763,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "firecrawl/firecrawl",
+    "stars": 217307,
+    "forks": 11648,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "langchain-ai/langgraph",
+    "stars": 45893,
+    "forks": 7955,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "crewAIInc/crewAI",
+    "stars": 61555,
+    "forks": 9397,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "microsoft/autogen",
+    "stars": 61968,
+    "forks": 9446,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "fullName": "obra/superpowers",
+    "stars": 333412,
+    "forks": 29899,
+    "fetchedAt": "2026-12-06"
+  }
+]
